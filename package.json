@@ -4,8 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:css": "sass --no-source-map --style=compressed scss/main.scss css/style.css",
-    "watch:css": "sass --no-source-map --style=compressed --watch scss/main.scss:css/style.css"
+    "build:css": "sass --no-source-map --style=expanded scss/main.scss css/style.css",
+    "watch:css": "sass --no-source-map --style=expanded --watch scss/main.scss:css/style.css"
   },
   "devDependencies": {
     "sass": "^1.108.2"
