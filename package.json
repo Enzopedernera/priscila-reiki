@@ -2,6 +2,7 @@
   "name": "vive-reiki",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
     "build:css": "sass --no-source-map --style=compressed scss/main.scss css/style.css",
     "watch:css": "sass --no-source-map --style=compressed --watch scss/main.scss:css/style.css"

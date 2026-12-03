@@ -4,7 +4,7 @@
 .akashic-reading { background: var(--paper); }
 .akashic-steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 42px; }
 .akashic-step { display: grid; grid-template-columns: 42px 1fr; gap: 18px; padding: 23px 0; border-top: 1px solid var(--line); }
-.akashic-step>span { color: var(--gold); font-size: .74rem; }
+.akashic-step>span { color: var(--gold-text); font-size: .74rem; }
 .akashic-step h3 { margin-bottom: 7px; font-size: 1.4rem; }
 .akashic-step p { max-width: 480px; margin-bottom: 0; color: var(--muted); font-size: .88rem; }
 .akashic-questions { background: var(--stone); }

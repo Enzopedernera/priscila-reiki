@@ -7,7 +7,7 @@
 .form-field label { display: block; margin-bottom: 7px; font-size: .78rem; font-weight: 600; }
 .form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 48px; padding: 11px 13px; border: 1px solid rgba(48,60,52,.25); border-radius: var(--radius-none); background: white; font-size: .9rem; }
 .form-field textarea { min-height: 116px; resize: vertical; }
-.form-field input::placeholder, .form-field textarea::placeholder { color: #858980; }
+.form-field input::placeholder, .form-field textarea::placeholder { color: #70756f; }
 .form-consent { display: grid; grid-template-columns: 19px 1fr; align-items: start; gap: 10px; margin-top: 20px; }
 .form-consent input { width: 17px; height: 17px; margin: 3px 0 0; accent-color: var(--sage-dark); }
 .form-consent label { color: var(--muted); font-size: .75rem; line-height: 1.55; }

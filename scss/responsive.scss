@@ -10,7 +10,9 @@
   .nav-links.open { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
   .nav-links>a:not(.button) { padding: 12px 0; border-bottom: 1px solid var(--line); }
   .nav-links .nav-cta { margin-top: 15px; }
+  .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .service-card { grid-template-columns: .7fr 1.3fr; }
+  .services-grid>.service-card:last-child:nth-child(odd) { grid-column: 1 / -1; width: min(100%, 552px); justify-self: center; }
   .service-image img { min-height: 400px; }
 }
 @include respond-down("tablet") {
@@ -62,7 +64,7 @@
   .hero-note { right: 17px; bottom: 18px; font-size: .56rem; }
   .welcome-grid { gap: 20px; }
   .service-card { grid-template-columns: 1fr; }
-  .service-image img { height: 245px; min-height: 0; aspect-ratio: 1.5; }
+  .service-image img { height: 280px; min-height: 0; aspect-ratio: 1.5; }
   .service-body { padding: 23px; }
   .benefit-list { grid-template-columns: 1fr; }
   .benefit-list li { padding: 14px 0; }
